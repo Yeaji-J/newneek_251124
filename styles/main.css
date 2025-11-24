@@ -121,6 +121,11 @@ body #container .title_wrap #author_info {
   gap: 32px;
   align-items: center;
 }
+body #container .title_wrap #author_info .btn_ver {
+  padding: 8px 16px;
+  background-color: #E5E5E5;
+  border-radius: 8px;
+}
 body #container .card {
   display: flex;
   flex-flow: column nowrap;

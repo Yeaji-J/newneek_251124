@@ -47,6 +47,7 @@ body {
             @include flex-col; gap:32px;
             #author_info {
                 @include flex-row; gap:32px; align-items:center;
+                .btn_ver {padding:8px 16px; background-color:$btn_grey; border-radius:8px;}
             }
         }
         .card {
