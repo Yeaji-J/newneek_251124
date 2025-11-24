@@ -1,0 +1,48 @@
+$font-size-40-h2:2.5rem;
+$font-size-28-p-contents-title:1.75rem;
+$font-size-20-menu:1.25rem;
+$font-size-18-p-contents:1.125rem;
+$font-size-14-p-photo-desc:0.875rem;
+$font-weight-med:500; //
+$font-weight-sbold:600; //h2,contents-title
+$point-color-yellow:#FFF3C5;
+$point-color-orange:#FF8D28;
+$btn_grey:#E5E5E5;
+$photo_desc:#AAA;
+$black:#000;
+$white:#FFF;
+
+@mixin h2-title {
+    font-size:$font-size-40-h2;
+    font-weight:$font-weight-sbold;
+    line-height:150%;
+}
+@mixin header-menu {
+    font-size:$font-size-20-menu;
+    font-weight:$font-weight-med;
+    line-height:150%;
+}
+@mixin subtitle {
+    font-size:$font-size-28-p-contents-title;
+    font-weight:$font-weight-sbold;
+    line-height:150%;
+}
+@mixin contents { //카드뉴스 본문, 버튼 텍스트, 해시태그, 저자
+    font-size:$font-size-18-p-contents;
+    font-weight:$font-weight-med;
+    line-height:150%;
+}
+@mixin photo-desc {
+    font-size:$font-size-14-p-photo-desc;
+    font-weight:$font-weight-med;
+    line-height:150%;
+    color:$photo_desc;
+}
+@mixin flex-row {
+    display:flex;
+    flex-flow:row nowrap;
+}
+@mixin flex-col {
+    display:flex;
+    flex-flow:column nowrap;
+}

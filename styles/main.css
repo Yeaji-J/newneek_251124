@@ -1,0 +1,170 @@
+@charset "UTF-8";
+/* 공통 */
+h2#title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.sub_title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+p.contents_txt {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 150%;
+}
+
+.photo_wrap p {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 150%;
+  color: #AAA;
+}
+
+.gnb_menu {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 150%;
+}
+
+.half_sized_photo {
+  width: 700px;
+  height: 500px;
+}
+
+.para {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 24px;
+}
+
+.login {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 150%;
+}
+
+/* 개별 */
+body {
+  width: 100vw;
+  height: 100vh;
+}
+body header {
+  width: 100%;
+  height: 100px;
+  padding: 0 120px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-bottom: solid 1px #000;
+  background-color: rgba(255, 255, 255, 0.6);
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+}
+body header .gnb {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 32px;
+  align-items: center;
+}
+body header h1 {
+  width: 280px;
+  height: 40px;
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+body header h1 img {
+  width: 100%;
+  height: 100%;
+}
+body header .btn {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 32px;
+  align-items: center;
+}
+body header .btn a {
+  width: 32px;
+  height: 32px;
+}
+body header .btn a img {
+  width: 100%;
+  height: 100%;
+}
+body header .btn .login {
+  padding: 4px 8px;
+  color: #FFF3C5;
+  background-color: #FF8D28;
+  border-radius: 8px;
+}
+body #container {
+  padding: 220px 280px 120px;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 80px;
+}
+body #container .title_wrap {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 32px;
+}
+body #container .title_wrap #author_info {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 32px;
+  align-items: center;
+}
+body #container .card {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 40px;
+}
+body #container .card .para_wrap {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 24px;
+  align-items: center;
+}
+body #container .card .photo_wrap {
+  text-align: center;
+}
+body #container #more_info .hashtags {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 16px;
+  align-items: center;
+  padding-bottom: 16px;
+}
+body #container #more_info .hashtags span {
+  padding: 4px 8px;
+  background-color: #E5E5E5;
+  border-radius: 2px;
+}
+body #container #more_info .txt_ver:hover {
+  text-decoration: underline;
+}
+body footer {
+  padding: 120px 280px;
+  background-color: #000;
+}
+body footer .linked_page {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 32px;
+  padding-bottom: 12px;
+}
+body footer .linked_page span {
+  color: #FFF;
+}
+body footer address {
+  color: #FFF;
+}
+
+/*# sourceMappingURL=main.css.map */

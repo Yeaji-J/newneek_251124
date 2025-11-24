@@ -1,0 +1,80 @@
+@use "./common.scss" as*;
+
+/* 공통 */
+h2#title {@include h2-title;}
+.sub_title {@include subtitle;}
+p.contents_txt {@include contents;}
+.photo_wrap {p {@include photo-desc;}}
+.gnb_menu {@include header-menu;}
+.half_sized_photo {width:700px; height:500px;}
+.para {@include flex-col; gap:24px;}
+.login {@include contents;}
+
+/* 개별 */
+
+body {
+    width:100vw; height:100vh; 
+    header {
+        width:100%; height:100px; padding:0 120px;
+        position:fixed; top:0; left:0; border-bottom:solid 1px $black;
+        background-color:rgba(255,255,255,0.6);
+        @include flex-row; justify-content:space-between;
+        .gnb {
+            @include flex-row; gap:32px; align-items:center;
+        }
+        h1 {
+            width:280px; height:40px;
+            position:fixed; top:30px; left:50%; transform:translateX(-50%);
+            img {width:100%; height:100%;}
+        }
+        .btn {
+            @include flex-row; gap:32px; align-items:center;
+            a {
+                width:32px; height:32px;
+                img {width:100%; height:100%;}
+            }
+            .login {
+                padding:4px 8px; color:$point-color-yellow;
+                background-color:$point-color-orange;
+                border-radius:8px;
+            }
+        }
+    }
+    #container {
+        padding: 220px 280px 120px;
+        @include flex-col; gap:80px;
+        .title_wrap {
+            @include flex-col; gap:32px;
+            #author_info {
+                @include flex-row; gap:32px; align-items:center;
+            }
+        }
+        .card {
+            @include flex-col; gap:40px;
+            .para_wrap {
+                @include flex-row; gap:24px; align-items:center;
+            }
+            .photo_wrap {
+                text-align:center;
+            }
+        }
+        #more_info {
+            .hashtags {
+                @include flex-row; gap:16px; align-items:center;
+                padding-bottom:16px;
+                span {padding:4px 8px; background-color:$btn_grey; border-radius:2px;}
+            }
+            .txt_ver:hover {text-decoration:underline;}
+        }
+    }
+    footer {
+        padding:120px 280px;
+        background-color:$black;
+        .linked_page {
+            @include flex-row; gap:32px;
+            padding-bottom:12px;
+            span {color:$white;}            
+        }
+        address {color:$white;}
+    }
+}
